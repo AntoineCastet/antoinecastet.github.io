@@ -54,7 +54,7 @@ Forthcoming in \textit{Proceedings of the National Academy of Sciences}.
 \end{enumerate}
 \end{rSection}
 
-\begin{rSection}{Working papers}
+\begin{rSection}{Work in progress}
 \begin{enumerate}
 \item \textbf{Climate Change and Gendered Structural Transformation in Africa}, with \href{https://scholar.google.com/citations?user=OwxVewYAAAAJ}{Martin Paul Jr. Tabe-Ojong} and \href{https://scholar.google.com/citations?user=-ga5p8UAAAAJ}{Kibrom Abay}. \\
 Revise and Resubmit at \textit{Journal of Development Economics}.

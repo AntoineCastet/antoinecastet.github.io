@@ -29,8 +29,7 @@ antoine.castet@univ-rouen.fr
 🔗 <a href="PDF/CV_Antoine_Castet.pdf">CV</a> ·
 <a href="https://scholar.google.com/citations?user=PAZtH9YAAAAJ&hl=fr">Google Scholar</a> ·
 <a href="https://ideas.repec.org/f/pca1705.html">RePEc</a> ·
-<a href="http://www.linkedin.com/in/antoine-castet">LinkedIn</a> ·
-<a href="https://x.com/Antoine_Castet">Twitter</a>
+<a href="http://www.linkedin.com/in/antoine-castet">LinkedIn</a>
 
 ::: {.about}
 My research lies at the intersection of agricultural and environmental economics. It focuses mainly on agricultural productivity dynamics and food insecurity in Africa. In particular, I have studied the effects of land investments on rural populations, as well as the impact of climate variability on employment and input use.
